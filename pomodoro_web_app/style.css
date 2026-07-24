@@ -1,0 +1,61 @@
+body {
+
+    background:#f7f5dd;
+    text-align:center;
+    font-family:Courier;
+
+}
+
+
+h1 {
+
+    color:#9bdeac;
+    font-size:40px;
+
+}
+
+
+
+.timer {
+
+    position:relative;
+    display:inline-block;
+
+}
+
+
+.timer img {
+
+    width:500px;
+
+}
+
+
+
+#time {
+
+    position:absolute;
+
+    top:295px;
+    left:165px;
+
+    color:white;
+
+    font-size:50px;
+    font-weight:bold;
+
+}
+
+
+
+button {
+
+    margin:20px;
+
+    padding:15px 30px;
+
+    font-size:20px;
+
+    cursor:pointer;
+
+}
